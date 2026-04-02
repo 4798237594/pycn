@@ -1,0 +1,11 @@
+include LICENSE
+include README.md
+include pyproject.toml  
+include setup.py  
+graft pycn/data 
+global-include *.py 
+prclude *.pyc
+prclude *.pyo
+prclude __pycache__
+prclude *.so 
+prclude .DS_Store 
